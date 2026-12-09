@@ -1,0 +1,9 @@
+POCKET PETS — 0.4.0
+1. Extraia o ZIP em uma pasta.
+2. Abra chrome://extensions no Chrome.
+3. Ative Modo do desenvolvedor.
+4. Clique em Carregar sem compactação e selecione a pasta que contém manifest.json.
+5. Atualize a página do ChatGPT.
+6. Use o ícone da extensão para selecionar Byte, Shadow ou Orbit, ocultar ou restaurar a posição.
+Clique no mascote para interagir e arraste para mover. Ele dorme após 60 segundos sem interação e reage quando o botão de parar geração é detectado.
+Não envia dados para servidores; salva somente preferências localmente. Não altera as mensagens ou o layout do ChatGPT. A detecção de respostas depende da interface e pode precisar de ajuste. Versão 0.4: exploração opcional, reações variadas e modo silencioso. A exploração ocorre apenas enquanto o mascote está ocioso; desative no popup se preferir posição fixa. Preferências salvas localmente. Código validado sintaticamente, sem teste em navegador real. Se a instalação estiver bloqueada pela administração do navegador, não tente contornar essa política.

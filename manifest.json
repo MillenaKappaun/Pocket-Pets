@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Pocket Pets",
+  "version": "0.4.0",
+  "description": "Três pequenos companheiros animados para o ChatGPT.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "pets.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Pocket Pets",
+    "default_popup": "popup.html"
+  }
+}
